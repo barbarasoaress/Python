@@ -13,25 +13,6 @@ Este espaço registra minha evolução no aprendizado da linguagem, reunindo a p
 - Organizar exemplos e anotações para revisitar o conteúdo.
 - Registrar minha evolução com Git e GitHub.
 
-## Conteúdos adicionados
-
-| Aula | Assuntos praticados | Arquivo |
-| --- | --- | --- |
-| 1 | Comentários com `#`, textos entre aspas triplas e primeiros exemplos com `print()` | [aula1.py](CURSO_PYTHON/aula1.py) |
-| 2 | Uso de `print()` com vários argumentos e personalização do separador com `sep` | [aula2.py](CURSO_PYTHON/aula2.py) |
-
-A tabela descreve os arquivos presentes neste repositório; não representa a conclusão de todo o curso.
-
-## Organização
-
-```text
-Python/
-├── CURSO_PYTHON/
-│   ├── aula1.py
-│   └── aula2.py
-└── README.md
-```
-
 A pasta `CURSO_PYTHON` reúne os arquivos das aulas, numerados para facilitar a consulta.
 
 ## Como executar
