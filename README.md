@@ -15,34 +15,6 @@ Este espaço registra minha evolução no aprendizado da linguagem, reunindo a p
 
 A pasta `CURSO_PYTHON` reúne os arquivos das aulas, numerados para facilitar a consulta.
 
-## Como executar
-
-É necessário ter **Python 3** instalado. Os exemplos atuais utilizam apenas recursos da própria linguagem, sem bibliotecas externas.
-
-1. Clone o repositório ou baixe e extraia o ZIP pelo botão **Code → Download ZIP**:
-
-   ```bash
-   git clone https://github.com/barbarasoaress/Python.git
-   ```
-
-2. Abra a pasta do repositório no terminal ou no VS Code.
-
-3. Execute a aula desejada a partir da raiz do repositório:
-
-   ```bash
-   python CURSO_PYTHON/aula1.py
-   ```
-
-   Para executar a segunda aula:
-
-   ```bash
-   python CURSO_PYTHON/aula2.py
-   ```
-
-   Dependendo da instalação, use `py` no Windows ou `python3` no lugar de `python`.
-
-Os resultados aparecem no terminal. Cada arquivo pode ser executado separadamente.
-
 ## Sobre os estudos
 
 Este é um repositório pessoal de aprendizado, com exemplos e anotações feitos ao acompanhar o curso. Os arquivos refletem o estágio atual dos meus estudos e podem receber novas práticas ao longo do tempo.
